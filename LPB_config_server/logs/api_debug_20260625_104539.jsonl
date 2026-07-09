@@ -1,0 +1,2 @@
+{"seq": 1, "time": 1782355539.2547748, "iso_time": "2026-06-25T10:45:39", "level": "INFO", "message": "API server is not running", "data": null}
+{"seq": 2, "time": 1782355539.2567751, "iso_time": "2026-06-25T10:45:39", "level": "INFO", "message": "Runtime pump stopped", "data": null}

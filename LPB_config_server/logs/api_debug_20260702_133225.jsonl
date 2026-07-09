@@ -1,0 +1,5 @@
+{"seq": 1, "time": 1782970345.5947256, "iso_time": "2026-07-02T13:32:25", "level": "INFO", "message": "Command script stopped", "data": null}
+{"seq": 2, "time": 1782970364.0746927, "iso_time": "2026-07-02T13:32:44", "level": "INFO", "message": "Command script stopped", "data": null}
+{"seq": 3, "time": 1782970370.2687702, "iso_time": "2026-07-02T13:32:50", "level": "INFO", "message": "Runtime pump registered", "data": null}
+{"seq": 4, "time": 1782970370.2702703, "iso_time": "2026-07-02T13:32:50", "level": "INFO", "message": "Command script started", "data": {"path": "D:\\workstation\\isaac-sim-standalone-5.1.0-windows-x86_64\\extsUser\\LPB_config_server\\config\\default_demo_script.json", "steps": 6}}
+{"seq": 5, "time": 1782970381.3031907, "iso_time": "2026-07-02T13:33:01", "level": "INFO", "message": "Scene cleared", "data": null}

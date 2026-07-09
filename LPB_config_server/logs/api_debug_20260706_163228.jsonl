@@ -1,0 +1,7 @@
+{"seq": 1, "time": 1783326748.7772124, "iso_time": "2026-07-06T16:32:28", "level": "INFO", "message": "Command script stopped", "data": null}
+{"seq": 2, "time": 1783326901.699884, "iso_time": "2026-07-06T16:35:01", "level": "INFO", "message": "Scene cleared", "data": null}
+{"seq": 3, "time": 1783326905.858609, "iso_time": "2026-07-06T16:35:05", "level": "INFO", "message": "Command script stopped", "data": null}
+{"seq": 4, "time": 1783327047.2282116, "iso_time": "2026-07-06T16:37:27", "level": "INFO", "message": "Scene cleared", "data": null}
+{"seq": 5, "time": 1783327050.8583431, "iso_time": "2026-07-06T16:37:30", "level": "INFO", "message": "Command script stopped", "data": null}
+{"seq": 6, "time": 1783328135.609711, "iso_time": "2026-07-06T16:55:35", "level": "INFO", "message": "API server is not running", "data": null}
+{"seq": 7, "time": 1783328135.6107118, "iso_time": "2026-07-06T16:55:35", "level": "INFO", "message": "Runtime pump stopped", "data": null}
